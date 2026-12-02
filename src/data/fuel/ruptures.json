@@ -1,5 +1,5 @@
 {
-  "releveLe": "2026-12-02T20:42:42.874Z",
+  "releveLe": "2026-12-02T22:42:32.831Z",
   "source": "data.economie.gouv.fr, prix-des-carburants-en-france-flux-instantane-v2",
   "criteres": {
     "carburants": [
@@ -14,17 +14,17 @@
     "stationActiveJours": 10
   },
   "national": {
-    "stations": 9192,
-    "enRupture": 516,
-    "recentes": 388,
+    "stations": 9194,
+    "enRupture": 519,
+    "recentes": 391,
     "parCarburant": {
-      "Gazole": 115,
-      "E10": 203,
+      "Gazole": 117,
+      "E10": 205,
       "SP95": 97,
-      "SP98": 292
+      "SP98": 294
     },
     "part": 5.6,
-    "partRecentes": 4.2
+    "partRecentes": 4.3
   },
   "departements": {
     "10": {
@@ -265,14 +265,14 @@
     "31": {
       "nom": "Haute-Garonne",
       "stations": 189,
-      "enRupture": 11,
-      "recentes": 10,
+      "enRupture": 12,
+      "recentes": 11,
       "parCarburant": {
-        "E10": 4,
-        "SP98": 7,
+        "E10": 5,
+        "SP98": 8,
         "SP95": 1
       },
-      "part": 5.8
+      "part": 6.3
     },
     "32": {
       "nom": "Gers",
@@ -412,15 +412,15 @@
     "44": {
       "nom": "Loire-Atlantique",
       "stations": 161,
-      "enRupture": 16,
-      "recentes": 15,
+      "enRupture": 17,
+      "recentes": 16,
       "parCarburant": {
         "E10": 11,
-        "SP98": 10,
-        "Gazole": 2,
+        "SP98": 11,
+        "Gazole": 3,
         "SP95": 1
       },
-      "part": 9.9
+      "part": 10.6
     },
     "45": {
       "nom": "Loiret",
@@ -1009,19 +1009,19 @@
     },
     "95": {
       "nom": "Val-d'Oise",
-      "stations": 105,
+      "stations": 106,
       "enRupture": 12,
       "recentes": 11,
       "parCarburant": {
         "SP98": 11,
-        "E10": 7,
-        "Gazole": 2
+        "Gazole": 3,
+        "E10": 7
       },
-      "part": 11.4
+      "part": 11.3
     },
     "01": {
       "nom": "Ain",
-      "stations": 110,
+      "stations": 111,
       "enRupture": 4,
       "recentes": 4,
       "parCarburant": {
@@ -1075,13 +1075,14 @@
     "06": {
       "nom": "Alpes-Maritimes",
       "stations": 133,
-      "enRupture": 4,
-      "recentes": 3,
+      "enRupture": 5,
+      "recentes": 4,
       "parCarburant": {
         "SP98": 2,
-        "SP95": 2
+        "SP95": 2,
+        "E10": 1
       },
-      "part": 3
+      "part": 3.8
     },
     "07": {
       "nom": "Ardèche",
