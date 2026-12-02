@@ -1,5 +1,5 @@
 {
-  "releveLe": "2026-12-02T08:42:36.348Z",
+  "releveLe": "2026-12-02T09:42:29.466Z",
   "source": "data.economie.gouv.fr, prix-des-carburants-en-france-flux-instantane-v2",
   "criteres": {
     "carburants": [
@@ -14,27 +14,27 @@
     "stationActiveJours": 10
   },
   "national": {
-    "stations": 9135,
-    "enRupture": 549,
-    "recentes": 417,
+    "stations": 9147,
+    "enRupture": 539,
+    "recentes": 409,
     "parCarburant": {
-      "Gazole": 111,
-      "E10": 195,
-      "SP95": 115,
-      "SP98": 309
+      "Gazole": 107,
+      "E10": 196,
+      "SP95": 108,
+      "SP98": 307
     },
-    "part": 6,
-    "partRecentes": 4.6
+    "part": 5.9,
+    "partRecentes": 4.5
   },
   "departements": {
     "10": {
       "nom": "Aube",
       "stations": 64,
       "enRupture": 4,
-      "recentes": 3,
+      "recentes": 4,
       "parCarburant": {
         "Gazole": 1,
-        "E10": 1,
+        "E10": 2,
         "SP98": 2,
         "SP95": 1
       },
@@ -64,27 +64,28 @@
     "13": {
       "nom": "Bouches-du-Rhône",
       "stations": 261,
-      "enRupture": 10,
-      "recentes": 9,
+      "enRupture": 9,
+      "recentes": 8,
       "parCarburant": {
-        "Gazole": 4,
         "E10": 2,
-        "SP98": 4,
+        "SP98": 5,
+        "Gazole": 2,
         "SP95": 2
       },
-      "part": 3.8
+      "part": 3.4
     },
     "14": {
       "nom": "Calvados",
       "stations": 113,
-      "enRupture": 13,
+      "enRupture": 12,
       "recentes": 12,
       "parCarburant": {
         "SP98": 12,
-        "SP95": 3,
-        "Gazole": 1
+        "Gazole": 1,
+        "SP95": 2,
+        "E10": 1
       },
-      "part": 11.5
+      "part": 10.6
     },
     "15": {
       "nom": "Cantal",
@@ -92,14 +93,14 @@
       "enRupture": 2,
       "recentes": 2,
       "parCarburant": {
-        "SP98": 1,
+        "SP98": 2,
         "SP95": 1
       },
       "part": 4.7
     },
     "16": {
       "nom": "Charente",
-      "stations": 59,
+      "stations": 60,
       "enRupture": 1,
       "recentes": 0,
       "parCarburant": {
@@ -154,13 +155,13 @@
     "22": {
       "nom": "Côtes-d'Armor",
       "stations": 108,
-      "enRupture": 4,
-      "recentes": 4,
+      "enRupture": 3,
+      "recentes": 3,
       "parCarburant": {
-        "Gazole": 2,
+        "Gazole": 1,
         "SP98": 2
       },
-      "part": 3.7
+      "part": 2.8
     },
     "23": {
       "nom": "Creuse",
@@ -176,32 +177,32 @@
     "24": {
       "nom": "Dordogne",
       "stations": 89,
-      "enRupture": 7,
-      "recentes": 5,
+      "enRupture": 6,
+      "recentes": 4,
       "parCarburant": {
         "SP95": 3,
         "E10": 1,
         "SP98": 1,
-        "Gazole": 3
+        "Gazole": 2
       },
-      "part": 7.9
+      "part": 6.7
     },
     "25": {
       "nom": "Doubs",
       "stations": 101,
-      "enRupture": 7,
-      "recentes": 6,
+      "enRupture": 8,
+      "recentes": 7,
       "parCarburant": {
         "SP98": 4,
+        "Gazole": 4,
         "E10": 2,
-        "Gazole": 3,
         "SP95": 2
       },
-      "part": 6.9
+      "part": 7.9
     },
     "26": {
       "nom": "Drôme",
-      "stations": 108,
+      "stations": 111,
       "enRupture": 3,
       "recentes": 2,
       "parCarburant": {
@@ -209,7 +210,7 @@
         "SP95": 1,
         "SP98": 1
       },
-      "part": 2.8
+      "part": 2.7
     },
     "27": {
       "nom": "Eure",
@@ -218,7 +219,9 @@
       "recentes": 6,
       "parCarburant": {
         "SP98": 6,
-        "SP95": 1
+        "SP95": 1,
+        "Gazole": 1,
+        "E10": 1
       },
       "part": 7.4
     },
@@ -288,15 +291,15 @@
     "33": {
       "nom": "Gironde",
       "stations": 203,
-      "enRupture": 7,
-      "recentes": 3,
+      "enRupture": 6,
+      "recentes": 2,
       "parCarburant": {
-        "E10": 4,
         "Gazole": 1,
+        "E10": 3,
         "SP98": 2,
         "SP95": 2
       },
-      "part": 3.4
+      "part": 3
     },
     "34": {
       "nom": "Hérault",
@@ -333,16 +336,15 @@
     },
     "37": {
       "nom": "Indre-et-Loire",
-      "stations": 84,
-      "enRupture": 9,
+      "stations": 83,
+      "enRupture": 8,
       "recentes": 5,
       "parCarburant": {
-        "E10": 6,
-        "SP98": 5,
-        "Gazole": 1,
-        "SP95": 1
+        "E10": 5,
+        "SP98": 4,
+        "Gazole": 1
       },
-      "part": 10.7
+      "part": 9.6
     },
     "38": {
       "nom": "Isère",
@@ -391,14 +393,15 @@
     "42": {
       "nom": "Loire",
       "stations": 121,
-      "enRupture": 4,
-      "recentes": 2,
+      "enRupture": 5,
+      "recentes": 3,
       "parCarburant": {
+        "Gazole": 1,
         "SP95": 2,
         "SP98": 1,
         "E10": 1
       },
-      "part": 3.3
+      "part": 4.1
     },
     "43": {
       "nom": "Haute-Loire",
@@ -423,7 +426,7 @@
     },
     "45": {
       "nom": "Loiret",
-      "stations": 100,
+      "stations": 101,
       "enRupture": 5,
       "recentes": 5,
       "parCarburant": {
@@ -448,7 +451,7 @@
     },
     "47": {
       "nom": "Lot-et-Garonne",
-      "stations": 73,
+      "stations": 74,
       "enRupture": 1,
       "recentes": 0,
       "parCarburant": {
@@ -467,26 +470,26 @@
     "49": {
       "nom": "Maine-et-Loire",
       "stations": 105,
-      "enRupture": 12,
-      "recentes": 12,
+      "enRupture": 11,
+      "recentes": 11,
       "parCarburant": {
-        "SP95": 4,
-        "E10": 5,
-        "SP98": 6,
+        "SP95": 3,
+        "E10": 4,
+        "SP98": 7,
         "Gazole": 1
       },
-      "part": 11.4
+      "part": 10.5
     },
     "50": {
       "nom": "Manche",
       "stations": 108,
-      "enRupture": 4,
-      "recentes": 2,
+      "enRupture": 3,
+      "recentes": 1,
       "parCarburant": {
         "Gazole": 1,
-        "SP98": 3
+        "SP98": 2
       },
-      "part": 3.7
+      "part": 2.8
     },
     "51": {
       "nom": "Marne",
@@ -517,9 +520,8 @@
       "enRupture": 3,
       "recentes": 3,
       "parCarburant": {
-        "Gazole": 1,
-        "E10": 2,
         "SP98": 2,
+        "E10": 1,
         "SP95": 1
       },
       "part": 5.8
@@ -527,27 +529,27 @@
     "54": {
       "nom": "Meurthe-et-Moselle",
       "stations": 90,
-      "enRupture": 7,
-      "recentes": 7,
+      "enRupture": 6,
+      "recentes": 6,
       "parCarburant": {
         "SP98": 2,
         "E10": 3,
-        "SP95": 3,
+        "SP95": 2,
         "Gazole": 2
       },
-      "part": 7.8
+      "part": 6.7
     },
     "55": {
       "nom": "Meuse",
       "stations": 35,
-      "enRupture": 4,
-      "recentes": 4,
+      "enRupture": 3,
+      "recentes": 3,
       "parCarburant": {
         "Gazole": 1,
         "SP98": 2,
-        "E10": 2
+        "E10": 1
       },
-      "part": 11.4
+      "part": 8.6
     },
     "56": {
       "nom": "Morbihan",
@@ -564,16 +566,16 @@
     },
     "57": {
       "nom": "Moselle",
-      "stations": 122,
-      "enRupture": 11,
-      "recentes": 7,
+      "stations": 123,
+      "enRupture": 9,
+      "recentes": 5,
       "parCarburant": {
         "SP95": 1,
-        "SP98": 5,
-        "E10": 5,
-        "Gazole": 2
+        "SP98": 4,
+        "E10": 4,
+        "Gazole": 1
       },
-      "part": 9
+      "part": 7.3
     },
     "58": {
       "nom": "Nièvre",
@@ -591,7 +593,7 @@
       "nom": "Nord",
       "stations": 238,
       "enRupture": 11,
-      "recentes": 7,
+      "recentes": 8,
       "parCarburant": {
         "Gazole": 3,
         "E10": 7,
@@ -602,16 +604,16 @@
     },
     "60": {
       "nom": "Oise",
-      "stations": 114,
+      "stations": 113,
       "enRupture": 14,
       "recentes": 12,
       "parCarburant": {
         "SP95": 2,
-        "SP98": 12,
-        "E10": 3,
-        "Gazole": 2
+        "SP98": 11,
+        "E10": 4,
+        "Gazole": 1
       },
-      "part": 12.3
+      "part": 12.4
     },
     "61": {
       "nom": "Orne",
@@ -628,15 +630,15 @@
     "62": {
       "nom": "Pas-de-Calais",
       "stations": 222,
-      "enRupture": 9,
-      "recentes": 7,
+      "enRupture": 10,
+      "recentes": 8,
       "parCarburant": {
         "E10": 7,
         "SP95": 1,
         "Gazole": 2,
-        "SP98": 2
+        "SP98": 1
       },
-      "part": 4.1
+      "part": 4.5
     },
     "63": {
       "nom": "Puy-de-Dôme",
@@ -652,7 +654,7 @@
     },
     "64": {
       "nom": "Pyrénées-Atlantiques",
-      "stations": 106,
+      "stations": 107,
       "enRupture": 2,
       "recentes": 1,
       "parCarburant": {
@@ -682,39 +684,40 @@
     "67": {
       "nom": "Bas-Rhin",
       "stations": 140,
-      "enRupture": 36,
-      "recentes": 31,
+      "enRupture": 39,
+      "recentes": 34,
       "parCarburant": {
-        "SP98": 28,
+        "SP98": 30,
         "SP95": 6,
-        "E10": 6
+        "E10": 7,
+        "Gazole": 1
       },
-      "part": 25.7
+      "part": 27.9
     },
     "68": {
       "nom": "Haut-Rhin",
-      "stations": 111,
+      "stations": 112,
       "enRupture": 28,
       "recentes": 21,
       "parCarburant": {
         "E10": 20,
-        "Gazole": 10,
+        "Gazole": 11,
         "SP98": 14,
         "SP95": 6
       },
-      "part": 25.2
+      "part": 25
     },
     "69": {
       "nom": "Rhône",
       "stations": 188,
-      "enRupture": 7,
-      "recentes": 5,
+      "enRupture": 6,
+      "recentes": 4,
       "parCarburant": {
-        "SP95": 3,
-        "SP98": 5,
+        "SP95": 2,
+        "SP98": 4,
         "E10": 1
       },
-      "part": 3.7
+      "part": 3.2
     },
     "70": {
       "nom": "Haute-Saône",
@@ -731,14 +734,14 @@
     "71": {
       "nom": "Saône-et-Loire",
       "stations": 137,
-      "enRupture": 5,
-      "recentes": 3,
+      "enRupture": 4,
+      "recentes": 2,
       "parCarburant": {
         "E10": 2,
-        "Gazole": 2,
-        "SP98": 2
+        "SP98": 2,
+        "Gazole": 1
       },
-      "part": 3.6
+      "part": 2.9
     },
     "72": {
       "nom": "Sarthe",
@@ -766,16 +769,16 @@
     },
     "74": {
       "nom": "Haute-Savoie",
-      "stations": 120,
-      "enRupture": 8,
-      "recentes": 4,
+      "stations": 121,
+      "enRupture": 7,
+      "recentes": 3,
       "parCarburant": {
-        "Gazole": 4,
+        "Gazole": 3,
+        "E10": 4,
         "SP98": 3,
-        "E10": 3,
         "SP95": 1
       },
-      "part": 6.7
+      "part": 5.8
     },
     "75": {
       "nom": "Paris",
@@ -794,9 +797,9 @@
       "enRupture": 16,
       "recentes": 13,
       "parCarburant": {
-        "Gazole": 5,
+        "Gazole": 6,
         "SP95": 2,
-        "SP98": 9,
+        "SP98": 8,
         "E10": 4
       },
       "part": 10.1
@@ -807,9 +810,9 @@
       "enRupture": 13,
       "recentes": 9,
       "parCarburant": {
-        "SP98": 8,
-        "SP95": 2,
-        "Gazole": 4,
+        "SP98": 9,
+        "SP95": 1,
+        "Gazole": 3,
         "E10": 2
       },
       "part": 7.6
@@ -817,27 +820,26 @@
     "78": {
       "nom": "Yvelines",
       "stations": 136,
-      "enRupture": 16,
-      "recentes": 11,
+      "enRupture": 15,
+      "recentes": 10,
       "parCarburant": {
         "E10": 6,
         "SP95": 8,
-        "SP98": 8,
+        "SP98": 7,
         "Gazole": 3
       },
-      "part": 11.8
+      "part": 11
     },
     "79": {
       "nom": "Deux-Sèvres",
       "stations": 66,
-      "enRupture": 4,
-      "recentes": 3,
+      "enRupture": 3,
+      "recentes": 2,
       "parCarburant": {
         "Gazole": 1,
-        "SP98": 2,
-        "E10": 1
+        "SP98": 2
       },
-      "part": 6.1
+      "part": 4.5
     },
     "80": {
       "nom": "Somme",
@@ -853,12 +855,12 @@
     "81": {
       "nom": "Tarn",
       "stations": 70,
-      "enRupture": 2,
-      "recentes": 2,
+      "enRupture": 3,
+      "recentes": 3,
       "parCarburant": {
-        "SP98": 2
+        "SP98": 3
       },
-      "part": 2.9
+      "part": 4.3
     },
     "82": {
       "nom": "Tarn-et-Garonne",
@@ -873,18 +875,18 @@
     "83": {
       "nom": "Var",
       "stations": 156,
-      "enRupture": 4,
-      "recentes": 4,
+      "enRupture": 3,
+      "recentes": 3,
       "parCarburant": {
         "E10": 1,
-        "SP98": 3,
-        "Gazole": 1
+        "Gazole": 1,
+        "SP98": 2
       },
-      "part": 2.6
+      "part": 1.9
     },
     "84": {
       "nom": "Vaucluse",
-      "stations": 94,
+      "stations": 95,
       "enRupture": 3,
       "recentes": 2,
       "parCarburant": {
@@ -897,14 +899,14 @@
     "85": {
       "nom": "Vendée",
       "stations": 108,
-      "enRupture": 5,
-      "recentes": 5,
+      "enRupture": 4,
+      "recentes": 4,
       "parCarburant": {
-        "SP95": 3,
+        "SP95": 2,
         "SP98": 1,
         "E10": 1
       },
-      "part": 4.6
+      "part": 3.7
     },
     "86": {
       "nom": "Vienne",
@@ -919,7 +921,7 @@
     },
     "87": {
       "nom": "Haute-Vienne",
-      "stations": 73,
+      "stations": 74,
       "enRupture": 2,
       "recentes": 2,
       "parCarburant": {
@@ -967,15 +969,15 @@
     "91": {
       "nom": "Essonne",
       "stations": 124,
-      "enRupture": 11,
-      "recentes": 8,
+      "enRupture": 13,
+      "recentes": 10,
       "parCarburant": {
-        "Gazole": 3,
-        "E10": 5,
+        "Gazole": 4,
+        "E10": 6,
         "SP95": 3,
-        "SP98": 7
+        "SP98": 8
       },
-      "part": 8.9
+      "part": 10.5
     },
     "92": {
       "nom": "Hauts-de-Seine",
@@ -991,28 +993,28 @@
     "93": {
       "nom": "Seine-Saint-Denis",
       "stations": 83,
-      "enRupture": 9,
-      "recentes": 7,
+      "enRupture": 8,
+      "recentes": 6,
       "parCarburant": {
-        "SP98": 8,
+        "SP98": 7,
         "SP95": 2,
         "E10": 2,
         "Gazole": 1
       },
-      "part": 10.8
+      "part": 9.6
     },
     "94": {
       "nom": "Val-de-Marne",
       "stations": 76,
-      "enRupture": 11,
+      "enRupture": 12,
       "recentes": 7,
       "parCarburant": {
         "E10": 4,
-        "SP98": 8,
+        "SP98": 9,
         "Gazole": 1,
         "SP95": 3
       },
-      "part": 14.5
+      "part": 15.8
     },
     "95": {
       "nom": "Val-d'Oise",
@@ -1072,7 +1074,7 @@
     },
     "05": {
       "nom": "Hautes-Alpes",
-      "stations": 37,
+      "stations": 38,
       "enRupture": 0,
       "recentes": 0,
       "parCarburant": {},
@@ -1085,7 +1087,7 @@
       "recentes": 2,
       "parCarburant": {
         "SP95": 2,
-        "SP98": 1
+        "E10": 1
       },
       "part": 2.3
     },
@@ -1103,15 +1105,15 @@
     },
     "08": {
       "nom": "Ardennes",
-      "stations": 43,
+      "stations": 44,
       "enRupture": 4,
-      "recentes": 3,
+      "recentes": 2,
       "parCarburant": {
-        "Gazole": 3,
+        "Gazole": 2,
         "E10": 3,
         "SP98": 4
       },
-      "part": 9.3
+      "part": 9.1
     },
     "09": {
       "nom": "Ariège",
