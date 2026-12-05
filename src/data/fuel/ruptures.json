@@ -1,5 +1,5 @@
 {
-  "releveLe": "2026-12-05T21:42:27.749Z",
+  "releveLe": "2026-12-05T22:17:29.297Z",
   "source": "data.economie.gouv.fr, prix-des-carburants-en-france-flux-instantane-v2",
   "criteres": {
     "carburants": [
@@ -14,17 +14,17 @@
     "stationActiveJours": 10
   },
   "national": {
-    "stations": 9154,
-    "enRupture": 565,
-    "recentes": 461,
+    "stations": 9155,
+    "enRupture": 568,
+    "recentes": 464,
     "parCarburant": {
-      "Gazole": 124,
-      "E10": 251,
+      "Gazole": 126,
+      "E10": 253,
       "SP95": 89,
-      "SP98": 355
+      "SP98": 359
     },
     "part": 6.2,
-    "partRecentes": 5
+    "partRecentes": 5.1
   },
   "departements": {
     "10": {
@@ -301,15 +301,16 @@
     },
     "34": {
       "nom": "Hérault",
-      "stations": 156,
-      "enRupture": 5,
-      "recentes": 5,
+      "stations": 157,
+      "enRupture": 6,
+      "recentes": 6,
       "parCarburant": {
-        "SP98": 4,
-        "E10": 1,
+        "SP98": 5,
+        "E10": 2,
+        "Gazole": 1,
         "SP95": 1
       },
-      "part": 3.2
+      "part": 3.8
     },
     "35": {
       "nom": "Ille-et-Vilaine",
@@ -593,15 +594,15 @@
     "59": {
       "nom": "Nord",
       "stations": 240,
-      "enRupture": 14,
-      "recentes": 12,
+      "enRupture": 15,
+      "recentes": 13,
       "parCarburant": {
         "Gazole": 3,
-        "E10": 13,
+        "E10": 14,
         "SP98": 4,
         "SP95": 1
       },
-      "part": 5.8
+      "part": 6.3
     },
     "60": {
       "nom": "Oise",
@@ -700,15 +701,15 @@
     "68": {
       "nom": "Haut-Rhin",
       "stations": 111,
-      "enRupture": 26,
-      "recentes": 24,
+      "enRupture": 27,
+      "recentes": 25,
       "parCarburant": {
-        "SP98": 21,
+        "SP98": 22,
         "Gazole": 11,
         "E10": 16,
         "SP95": 5
       },
-      "part": 23.4
+      "part": 24.3
     },
     "69": {
       "nom": "Rhône",
@@ -825,7 +826,7 @@
       "enRupture": 18,
       "recentes": 14,
       "parCarburant": {
-        "SP98": 12,
+        "SP98": 13,
         "E10": 7,
         "SP95": 6,
         "Gazole": 4
@@ -1031,9 +1032,9 @@
       "enRupture": 15,
       "recentes": 15,
       "parCarburant": {
-        "SP98": 13,
-        "E10": 6,
-        "Gazole": 2
+        "SP98": 14,
+        "Gazole": 3,
+        "E10": 6
       },
       "part": 14.2
     },
