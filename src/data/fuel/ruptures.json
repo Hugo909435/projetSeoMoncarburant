@@ -1,5 +1,5 @@
 {
-  "releveLe": "2026-12-11T14:42:37.726Z",
+  "releveLe": "2026-12-11T14:58:38.763Z",
   "source": "data.economie.gouv.fr, prix-des-carburants-en-france-flux-instantane-v2",
   "criteres": {
     "carburants": [
@@ -14,14 +14,14 @@
     "stationActiveJours": 10
   },
   "national": {
-    "stations": 8983,
-    "enRupture": 385,
-    "recentes": 297,
+    "stations": 8982,
+    "enRupture": 384,
+    "recentes": 296,
     "parCarburant": {
-      "Gazole": 103,
+      "Gazole": 101,
       "E10": 148,
       "SP95": 76,
-      "SP98": 192
+      "SP98": 193
     },
     "part": 4.3,
     "partRecentes": 3.3
@@ -141,13 +141,12 @@
     "21": {
       "nom": "Côte-d'Or",
       "stations": 99,
-      "enRupture": 2,
-      "recentes": 2,
+      "enRupture": 1,
+      "recentes": 1,
       "parCarburant": {
-        "Gazole": 2,
-        "SP95": 1
+        "Gazole": 1
       },
-      "part": 2
+      "part": 1
     },
     "22": {
       "nom": "Côtes-d'Armor",
@@ -228,7 +227,7 @@
     },
     "29": {
       "nom": "Finistère",
-      "stations": 136,
+      "stations": 135,
       "enRupture": 3,
       "recentes": 2,
       "parCarburant": {
@@ -455,13 +454,13 @@
     "50": {
       "nom": "Manche",
       "stations": 108,
-      "enRupture": 3,
-      "recentes": 3,
+      "enRupture": 4,
+      "recentes": 4,
       "parCarburant": {
-        "SP98": 1,
+        "SP98": 2,
         "E10": 2
       },
-      "part": 2.8
+      "part": 3.7
     },
     "51": {
       "nom": "Marne",
@@ -499,13 +498,13 @@
     "54": {
       "nom": "Meurthe-et-Moselle",
       "stations": 88,
-      "enRupture": 5,
-      "recentes": 4,
+      "enRupture": 4,
+      "recentes": 3,
       "parCarburant": {
         "E10": 2,
-        "Gazole": 3
+        "Gazole": 2
       },
-      "part": 5.7
+      "part": 4.5
     },
     "55": {
       "nom": "Meuse",
@@ -709,14 +708,14 @@
     "72": {
       "nom": "Sarthe",
       "stations": 86,
-      "enRupture": 6,
-      "recentes": 5,
+      "enRupture": 5,
+      "recentes": 4,
       "parCarburant": {
         "SP95": 2,
-        "SP98": 3,
+        "SP98": 2,
         "Gazole": 1
       },
-      "part": 7
+      "part": 5.8
     },
     "73": {
       "nom": "Savoie",
@@ -1007,12 +1006,14 @@
     "03": {
       "nom": "Allier",
       "stations": 72,
-      "enRupture": 1,
-      "recentes": 1,
+      "enRupture": 2,
+      "recentes": 2,
       "parCarburant": {
+        "SP95": 1,
+        "SP98": 1,
         "E10": 1
       },
-      "part": 1.4
+      "part": 2.8
     },
     "04": {
       "nom": "Alpes-de-Haute-Provence",
