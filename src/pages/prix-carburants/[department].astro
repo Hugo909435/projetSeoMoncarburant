@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import LocalBrands from '../../components/LocalBrands.astro';
 import departments from '../../data/departments.json';
 import statsNational from '../../data/fuel/stats-national.json';
 import meta from '../../data/fuel/meta.json';
@@ -326,6 +327,8 @@ const jsonLdGasStations = dept.num === '53'
           </table>
         </div>
       </section>
+
+      <LocalBrands stations={stations} heading={`Les enseignes dans le département : ${dept.name}`} />
 
       <!-- Départements limitrophes -->
       {neighborDepts.length > 0 && (

@@ -37,7 +37,7 @@ On m'a posé la question plusieurs fois depuis l'article sur le calendrier Lecle
 
 Système U n'est pas un cas à part : c'est une coopérative de commerçants indépendants, exactement comme Leclerc, et l'enseigne fait régulièrement du prix coûtant elle aussi. La dernière opération en date a été annoncée les **dimanche 2 et lundi 3 août 2026**, dans près de 700 stations du réseau, pour le chassé-croisé estival.
 
-Côté prix affichés hors opération, Système U reste l'une des enseignes les moins chères de France : le Gazole y tourne autour de 1,843 €/L, juste derrière Leclerc et devant Auchan comme Intermarché. Pour le détail des conditions et le suivi des prochaines dates, notre [calendrier des opérations prix coûtant](/prix-coutant-carburant/) reste la référence à jour.
+Côté prix affichés hors opération, Système U reste l'une des enseignes les moins chères de France : le Gazole y tourne autour de 1,843 €/L, juste derrière Leclerc et devant Auchan comme Intermarché. Les tarifs du moment sont sur notre page des [prix du carburant Super U aujourd'hui](/prix-carburants/enseigne/super-u/). Pour le détail des conditions et le suivi des prochaines dates, notre [calendrier des opérations prix coûtant](/prix-coutant-carburant/) reste la référence à jour.
 
 ---
 
@@ -75,7 +75,7 @@ Autrement dit : si vous cherchez du prix coûtant "chez Cora" en 2026, la vraie 
 | Intermarché | 1,853 €/L |
 | Moyenne nationale | 1,894 €/L |
 
-Les stations ex-Casino et ex-Cora ne forment plus un groupe assez homogène pour figurer à part : leurs prix suivent désormais ceux de l'enseigne qui les a reprises.
+Les stations ex-Casino et ex-Cora ne forment plus un groupe assez homogène pour figurer à part : leurs prix suivent désormais ceux de l'enseigne qui les a reprises, par exemple les [prix du carburant Intermarché](/prix-carburants/enseigne/intermarche/).
 
 ---
 

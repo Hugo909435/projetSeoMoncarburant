@@ -62,9 +62,9 @@ L'intérêt de Leclerc tient ailleurs : un gazole moyen à **2,411 €/L** mi-se
 
 ## Système U et Intermarché : le carburant exclu de la cagnotte
 
-Même logique chez **Système U** : le carburant fait partie des achats exclus de la Carte U, avec les services, le gaz et la presse. Les fameux « 10 % en euros sur la Carte U » du mardi ne concernent que les produits de la marque U.
+Même logique chez **Système U** : le carburant fait partie des achats exclus de la Carte U, avec les services, le gaz et la presse. Les fameux « 10 % en euros sur la Carte U » du mardi ne concernent que les produits de la marque U. Pour payer moins cher, mieux vaut comparer les [prix du carburant chez Super U aujourd'hui](/prix-carburants/enseigne/super-u/).
 
-Chez **Intermarché**, le carburant ne fait pas grossir la cagnotte et ne donne pas droit aux vignettes des opérations de collection. Certains magasins proposent de temps en temps une remise carburant réservée aux porteurs de carte, mais ces offres restent locales et courtes.
+Chez **Intermarché**, le carburant ne fait pas grossir la cagnotte et ne donne pas droit aux vignettes des opérations de collection. Certains magasins proposent de temps en temps une remise carburant réservée aux porteurs de carte, mais ces offres restent locales et courtes. Le plus utile reste de consulter les [prix du gasoil et de l'essence chez Intermarché](/prix-carburants/enseigne/intermarche/).
 
 Les deux enseignes misent sur autre chose : leurs opérations à prix coûtant, que nous suivons dans notre [calendrier du carburant à prix coûtant](/prix-coutant-carburant/). Intermarché a d'ailleurs fait parler de lui début septembre avec la [folle semaine de Pocé-sur-Cisse](/blog/intermarche-poce-sur-cisse-folle-semaine-septembre-2026/).
 

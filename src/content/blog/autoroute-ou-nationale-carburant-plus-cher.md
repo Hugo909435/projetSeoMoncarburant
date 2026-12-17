@@ -123,7 +123,7 @@ Beaucoup d'automobilistes l'ignorent, mais les bretelles de sortie d'autoroute a
 Toutes les stations ne se valent pas, même au sein d'une même catégorie. Voici la hiérarchie observée en moyenne nationale en juin 2026 :
 
 **1. Grandes surfaces (les moins chères)**
-Leclerc, Carrefour, Intermarché, Système U, Auchan. Le carburant est un produit d'appel : les marges sont réduites au minimum, parfois nulles lors des opérations "à prix coûtant". C'est systématiquement le choix le plus économique.
+Leclerc, Carrefour, [Intermarché](/prix-carburants/enseigne/intermarche/), [Système U](/prix-carburants/enseigne/super-u/), Auchan. Le carburant est un produit d'appel : les marges sont réduites au minimum, parfois nulles lors des opérations "à prix coûtant". C'est systématiquement le choix le plus économique.
 
 **2. Stations indépendantes et petites enseignes**
 Avia, stations rurales, indépendants. Les prix sont généralement proches de ceux des grandes surfaces, parfois légèrement au-dessus (+2 à 5 c/L). L'avantage : elles sont souvent implantées dans des zones où les supermarchés sont absents.

@@ -63,6 +63,7 @@ Avec un écart national aussi faible entre les trois enseignes, la station indiv
 Le plus simple reste de vérifier au cas par cas :
 
 - Notre [comparateur de prix](/prix-carburants/) liste les stations Leclerc, Intermarché et Carrefour les plus proches, triées par prix.
+- Pour suivre une seule enseigne, consultez les [prix du carburant chez Intermarché aujourd'hui](/prix-carburants/enseigne/intermarche/) ou les [prix du carburant chez Super U](/prix-carburants/enseigne/super-u/).
 - Pour approfondir chaque enseigne, nos guides dédiés détaillent leurs opérations à prix coûtant respectives : [le calendrier Leclerc, Intermarché et Carrefour](/prix-coutant-carburant/), [les avantages carburant Intermarché](/blog/intermarche-carburant-prix-coutant-2026/) et [la carte Pass Carrefour](/blog/carrefour-carburant-prix-2026/).
 
 Ces opérations ponctuelles, quand elles tombent, font une différence bien plus grande que le classement moyen des enseignes : elles peuvent effacer 5 à 10 centimes de plus, temporairement, quelle que soit la marque du supermarché le plus proche de chez vous.

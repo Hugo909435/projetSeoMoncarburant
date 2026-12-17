@@ -9,6 +9,7 @@ import { buildCityIntro } from '../../../utils/city-intro';
 import { buildCityIdentity } from '../../../utils/city-identity';
 import { deptContent } from '../../../data/local-content';
 import LocalIdentity from '../../../components/LocalIdentity.astro';
+import LocalBrands from '../../../components/LocalBrands.astro';
 import { existsSync } from 'node:fs';
 import AdUnit from '../../../components/AdUnit.astro';
 import FAQ from '../../../components/FAQ.astro';
@@ -188,6 +189,8 @@ const jsonLdBreadcrumb = {
       </section>
 
       <AdUnit />
+
+      <LocalBrands stations={stations} heading={`Les enseignes à ${cityName}`} />
 
       <!-- Identité locale -->
       {cityIdentity && (

@@ -1,0 +1,61 @@
+---
+// Enseignes présentes sur un périmètre local (ville ou département), avec un
+// lien vers leur page nationale. Seules les enseignes réellement présentes et
+// disposant d'une page sont listées : jamais de lien vers une enseigne absente.
+import { comparablePrice, parisDay, rankComparableStations } from '../utils/fuel-comparison.mjs';
+
+interface Props {
+  stations: any[];
+  /** Titre complet du bloc, ex. « Les enseignes à Nantes ». */
+  heading: string;
+}
+
+const { stations, heading } = Astro.props;
+
+const brandSlugs = new Set(
+  Object.keys(import.meta.glob('../data/fuel/stations-by-brand/*.json'))
+    .map((path) => path.match(/\/([^/]+)\.json$/)?.[1])
+    .filter((slug) => slug && slug !== 'independent'),
+);
+
+const groups = new Map<string, { name: string; stations: any[] }>();
+for (const station of stations) {
+  const slug = station.enseigneSlug;
+  if (!slug || !brandSlugs.has(slug)) continue;
+  if (!groups.has(slug)) groups.set(slug, { name: station.enseigne ?? slug, stations: [] });
+  groups.get(slug)!.stations.push(station);
+}
+
+const brands = [...groups.entries()]
+  .map(([slug, group]) => {
+    const cheapest = rankComparableStations(group.stations, 'Gazole', parisDay())[0];
+    const price = cheapest ? comparablePrice(cheapest, 'Gazole') : null;
+    return { slug, name: group.name, count: group.stations.length, price };
+  })
+  .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name, 'fr'));
+---
+
+{brands.length > 0 && (
+  <section class="local-brands" aria-labelledby="local-brands-title">
+    <h2 id="local-brands-title">{heading}</h2>
+    <p class="lb-note">Prix le plus bas du gazole parmi les déclarations de 7 jours maximum, hors ruptures signalées. Chaque lien ouvre les prix de l'enseigne dans toute la France.</p>
+    <ul class="lb-list">
+      {brands.map((brand) => (
+        <li>
+          <a href={`/prix-carburants/enseigne/${brand.slug}/`}>Prix carburant {brand.name}</a>
+          <span>{brand.count} station{brand.count > 1 ? 's' : ''}{brand.price != null && ` · gazole dès ${brand.price.toFixed(3).replace('.', ',')} €/L`}</span>
+        </li>
+      ))}
+    </ul>
+  </section>
+)}
+
+<style>
+  .local-brands { margin-bottom: 3rem; }
+  .local-brands h2 { font-size: 1.2rem; font-weight: 700; color: var(--color-primary); margin: 0 0 1.25rem; border-bottom: 2px solid #e5e7eb; padding-bottom: 0.5rem; }
+  .lb-note { color: #475569; font-size: 0.875rem; line-height: 1.6; margin: 0 0 1rem; }
+  .lb-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); gap: 0.75rem; }
+  .lb-list li { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 0.5rem; padding: 0.75rem 1rem; }
+  .lb-list a { display: block; padding: 0.25rem 0; color: var(--color-primary); font-size: 0.9375rem; font-weight: 600; }
+  .lb-list span { color: #475569; font-size: 0.8125rem; }
+</style>

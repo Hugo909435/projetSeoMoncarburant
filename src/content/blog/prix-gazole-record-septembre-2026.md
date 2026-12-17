@@ -74,8 +74,8 @@ Nos données du 25 septembre montrent un écart net entre enseignes :
 |----------|----------------------|---------------------------|
 | TotalEnergies | 2,250 €/L | |
 | E.Leclerc | 2,389 €/L | + 7 € environ |
-| Super U | 2,399 €/L | + 7,50 € environ |
-| Intermarché | 2,409 €/L | + 8 € environ |
+| [Super U](/prix-carburants/enseigne/super-u/) | 2,399 €/L | + 7,50 € environ |
+| [Intermarché](/prix-carburants/enseigne/intermarche/) | 2,409 €/L | + 8 € environ |
 | Carrefour | 2,419 €/L | + 8,50 € environ |
 | Esso | 2,447 €/L | + 10 € environ |
 

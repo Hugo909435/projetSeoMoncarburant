@@ -1321,12 +1321,19 @@ for (const slug of brandSlugs) {
       if (!resp.ok) throw new Error('Impossible de charger les données de stations.');
       stations = await resp.json();
 
-      const cluster = L.markerClusterGroup({ chunkedLoading: true, maxClusterRadius: 50 });
+      const cluster = L.markerClusterGroup({
+        chunkedLoading: true,
+        // Par défaut, le regroupement bloque le thread par tranches de 200 ms.
+        chunkInterval: 40,
+        chunkDelay: 10,
+        maxClusterRadius: 50,
+      });
 
       // ~9 900 stations : construire tous les marqueurs d'un coup est une
       // tâche longue unique qui plombe le TBT. On découpe en lots répartis
-      // sur plusieurs frames pour laisser respirer le thread principal.
-      const CHUNK_SIZE = 800;
+      // sur plusieurs frames pour laisser respirer le thread principal. Le
+      // contenu des popups n'est construit qu'à leur ouverture.
+      const CHUNK_SIZE = 400;
       let i = 0;
       function addChunk() {
         const end = Math.min(i + CHUNK_SIZE, stations.length);
@@ -1349,7 +1356,7 @@ for (const slug of brandSlugs) {
               });
           cluster.addLayer(
             L.marker([s.lat, s.lng], { icon })
-              .bindPopup(buildPopup(s), { className: 'hm-popup', maxWidth: 270 })
+              .bindPopup(() => buildPopup(s), { className: 'hm-popup', maxWidth: 270 })
           );
         }
 
@@ -1374,6 +1381,7 @@ for (const slug of brandSlugs) {
 
   formEl?.addEventListener('submit', e => {
     e.preventDefault();
+    initMap();
     scrollToMap();
     doSearch(inputEl?.value || '');
   });
@@ -1403,11 +1411,19 @@ for (const slug of brandSlugs) {
 
   // La carte est une amélioration progressive, pas le contenu prioritaire de
   // la page (le spinner + le formulaire de recherche suffisent au premier
-  // rendu). On la charge une fois le thread principal disponible plutôt que
-  // de faire concourir ses requêtes (CSS/JS Leaflet, données stations) avec
-  // le rendu initial : ça évite qu'elle domine le LCP mobile.
+  // rendu). Les données stations pèsent plusieurs Mo : on ne les charge que
+  // si le visiteur fait défiler jusqu'à la carte ou lance une recherche. Le
+  // seuil de 25 % évite un chargement immédiat sur mobile, où le haut de la
+  // carte dépasse à peine du bas de l'écran.
   const win = window as any;
-  if (typeof win.requestIdleCallback === 'function') {
+  if (typeof win.IntersectionObserver === 'function') {
+    const mapObserver = new IntersectionObserver((entries) => {
+      if (!entries.some((entry) => entry.isIntersecting)) return;
+      mapObserver.disconnect();
+      initMap();
+    }, { threshold: 0.25 });
+    mapObserver.observe(mapEl);
+  } else if (typeof win.requestIdleCallback === 'function') {
     win.requestIdleCallback(initMap, { timeout: 2000 });
   } else {
     setTimeout(initMap, 200);

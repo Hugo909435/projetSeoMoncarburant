@@ -86,7 +86,7 @@ Dans le classement des grandes surfaces par prix carburant moyen, Carrefour se p
 | **Carrefour** | **1,881 €/L** |
 | Moyenne nationale | 1,894 €/L |
 
-Carrefour est moins cher que la moyenne, mais légèrement au-dessus d'Auchan et d'Intermarché. L'écart est toutefois minime (environ 3 centimes), et peut s'inverser localement selon les stations.
+Carrefour est moins cher que la moyenne, mais légèrement au-dessus d'Auchan et d'Intermarché. L'écart est toutefois minime (environ 3 centimes), et peut s'inverser localement selon les stations. Ces moyennes datent de juin 2026 : pour les tarifs actuels, voyez les [prix du carburant chez Super U](/prix-carburants/enseigne/super-u/) et les [prix du gasoil chez Intermarché](/prix-carburants/enseigne/intermarche/).
 
 ---
 

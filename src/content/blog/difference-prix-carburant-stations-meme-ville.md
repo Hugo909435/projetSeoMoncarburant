@@ -51,7 +51,7 @@ C'est donc la marge qui fait toute la différence. Elle peut descendre à quelqu
 
 ### Les hypermarchés vendent le carburant à perte ou presque
 
-Leclerc, Carrefour et Intermarché ont fait du carburant un produit d'appel depuis des années. Le principe : attirer le client sur le parking pour qu'il pousse ensuite un caddie dans les rayons, où la marge réelle se fait sur l'alimentaire et le non-alimentaire. Résultat, ces enseignes affichent régulièrement les prix les plus bas du marché, avec des opérations "carburant à prix coûtant" pendant les périodes de vacances.
+Leclerc, Carrefour et Intermarché ont fait du carburant un produit d'appel depuis des années. Le principe : attirer le client sur le parking pour qu'il pousse ensuite un caddie dans les rayons, où la marge réelle se fait sur l'alimentaire et le non-alimentaire. Résultat, ces enseignes affichent régulièrement les prix les plus bas du marché, avec des opérations "carburant à prix coûtant" pendant les périodes de vacances. Vous pouvez comparer leurs stations sur nos pages [prix du gasoil Intermarché](/prix-carburants/enseigne/intermarche/) et [prix du carburant Super U](/prix-carburants/enseigne/super-u/).
 
 ### Les stations de marque financent un service complet
 
