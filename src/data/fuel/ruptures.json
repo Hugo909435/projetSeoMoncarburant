@@ -1,5 +1,5 @@
 {
-  "releveLe": "2026-12-18T22:42:52.677Z",
+  "releveLe": "2026-12-18T23:42:36.275Z",
   "source": "data.economie.gouv.fr, prix-des-carburants-en-france-flux-instantane-v2",
   "criteres": {
     "carburants": [
@@ -14,16 +14,16 @@
     "stationActiveJours": 10
   },
   "national": {
-    "stations": 9196,
-    "enRupture": 371,
-    "recentes": 296,
+    "stations": 9197,
+    "enRupture": 373,
+    "recentes": 298,
     "parCarburant": {
-      "Gazole": 121,
-      "E10": 169,
+      "Gazole": 122,
+      "E10": 170,
       "SP95": 71,
-      "SP98": 187
+      "SP98": 188
     },
-    "part": 4,
+    "part": 4.1,
     "partRecentes": 3.2
   },
   "departements": {
@@ -292,14 +292,14 @@
     "35": {
       "nom": "Ille-et-Vilaine",
       "stations": 142,
-      "enRupture": 5,
-      "recentes": 5,
+      "enRupture": 6,
+      "recentes": 6,
       "parCarburant": {
-        "SP98": 3,
-        "E10": 2,
+        "E10": 3,
+        "SP98": 4,
         "Gazole": 2
       },
-      "part": 3.5
+      "part": 4.2
     },
     "36": {
       "nom": "Indre",
@@ -402,7 +402,7 @@
     },
     "45": {
       "nom": "Loiret",
-      "stations": 107,
+      "stations": 106,
       "enRupture": 3,
       "recentes": 2,
       "parCarburant": {
@@ -596,7 +596,7 @@
     },
     "62": {
       "nom": "Pas-de-Calais",
-      "stations": 215,
+      "stations": 216,
       "enRupture": 6,
       "recentes": 4,
       "parCarburant": {
@@ -801,13 +801,14 @@
     "79": {
       "nom": "Deux-Sèvres",
       "stations": 62,
-      "enRupture": 2,
-      "recentes": 1,
+      "enRupture": 3,
+      "recentes": 2,
       "parCarburant": {
         "SP98": 1,
-        "SP95": 1
+        "SP95": 1,
+        "Gazole": 1
       },
-      "part": 3.2
+      "part": 4.8
     },
     "80": {
       "nom": "Somme",
@@ -852,7 +853,7 @@
     },
     "84": {
       "nom": "Vaucluse",
-      "stations": 100,
+      "stations": 101,
       "enRupture": 2,
       "recentes": 1,
       "parCarburant": {
