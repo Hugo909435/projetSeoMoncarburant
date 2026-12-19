@@ -1,5 +1,5 @@
 {
-  "releveLe": "2026-12-19T11:42:43.573Z",
+  "releveLe": "2026-12-19T11:57:40.165Z",
   "source": "data.economie.gouv.fr, prix-des-carburants-en-france-flux-instantane-v2",
   "criteres": {
     "carburants": [
@@ -15,13 +15,13 @@
   },
   "national": {
     "stations": 9156,
-    "enRupture": 336,
-    "recentes": 262,
+    "enRupture": 338,
+    "recentes": 264,
     "parCarburant": {
       "Gazole": 98,
-      "E10": 137,
+      "E10": 138,
       "SP95": 71,
-      "SP98": 170
+      "SP98": 172
     },
     "part": 3.7,
     "partRecentes": 2.9
@@ -249,8 +249,8 @@
       "recentes": 7,
       "parCarburant": {
         "Gazole": 3,
-        "E10": 5,
-        "SP98": 3
+        "SP98": 4,
+        "E10": 5
       },
       "part": 3.7
     },
@@ -604,12 +604,13 @@
     "63": {
       "nom": "Puy-de-Dôme",
       "stations": 112,
-      "enRupture": 1,
-      "recentes": 0,
+      "enRupture": 2,
+      "recentes": 1,
       "parCarburant": {
-        "SP95": 1
+        "SP95": 1,
+        "E10": 1
       },
-      "part": 0.9
+      "part": 1.8
     },
     "64": {
       "nom": "Pyrénées-Atlantiques",
@@ -803,13 +804,14 @@
     "80": {
       "nom": "Somme",
       "stations": 99,
-      "enRupture": 2,
-      "recentes": 2,
+      "enRupture": 3,
+      "recentes": 3,
       "parCarburant": {
         "SP95": 1,
+        "SP98": 1,
         "Gazole": 1
       },
-      "part": 2
+      "part": 3
     },
     "81": {
       "nom": "Tarn",
