@@ -1,5 +1,5 @@
 {
-  "releveLe": "2026-12-19T20:42:39.585Z",
+  "releveLe": "2026-12-19T22:42:28.690Z",
   "source": "data.economie.gouv.fr, prix-des-carburants-en-france-flux-instantane-v2",
   "criteres": {
     "carburants": [
@@ -15,16 +15,16 @@
   },
   "national": {
     "stations": 9135,
-    "enRupture": 433,
-    "recentes": 359,
+    "enRupture": 438,
+    "recentes": 364,
     "parCarburant": {
-      "Gazole": 133,
-      "E10": 205,
+      "Gazole": 134,
+      "E10": 208,
       "SP95": 76,
-      "SP98": 228
+      "SP98": 233
     },
-    "part": 4.7,
-    "partRecentes": 3.9
+    "part": 4.8,
+    "partRecentes": 4
   },
   "departements": {
     "10": {
@@ -82,7 +82,7 @@
         "Gazole": 1,
         "SP95": 1,
         "SP98": 3,
-        "E10": 1
+        "E10": 2
       },
       "part": 3.5
     },
@@ -252,14 +252,14 @@
     "31": {
       "nom": "Haute-Garonne",
       "stations": 189,
-      "enRupture": 9,
-      "recentes": 9,
+      "enRupture": 10,
+      "recentes": 10,
       "parCarburant": {
         "Gazole": 3,
-        "E10": 7,
+        "E10": 8,
         "SP98": 5
       },
-      "part": 4.8
+      "part": 5.3
     },
     "32": {
       "nom": "Gers",
@@ -287,14 +287,14 @@
     "34": {
       "nom": "Hérault",
       "stations": 154,
-      "enRupture": 4,
-      "recentes": 3,
+      "enRupture": 5,
+      "recentes": 4,
       "parCarburant": {
-        "SP98": 2,
+        "SP98": 3,
         "SP95": 1,
         "E10": 1
       },
-      "part": 2.6
+      "part": 3.2
     },
     "35": {
       "nom": "Ille-et-Vilaine",
@@ -332,13 +332,13 @@
     "38": {
       "nom": "Isère",
       "stations": 180,
-      "enRupture": 3,
-      "recentes": 2,
+      "enRupture": 4,
+      "recentes": 3,
       "parCarburant": {
         "SP98": 2,
-        "E10": 2
+        "E10": 3
       },
-      "part": 1.7
+      "part": 2.2
     },
     "39": {
       "nom": "Jura",
@@ -667,7 +667,7 @@
       "enRupture": 20,
       "recentes": 12,
       "parCarburant": {
-        "SP98": 10,
+        "SP98": 11,
         "Gazole": 6,
         "E10": 7,
         "SP95": 7
@@ -713,15 +713,15 @@
     "71": {
       "nom": "Saône-et-Loire",
       "stations": 136,
-      "enRupture": 5,
-      "recentes": 5,
+      "enRupture": 6,
+      "recentes": 6,
       "parCarburant": {
-        "SP98": 4,
+        "SP98": 5,
         "Gazole": 1,
         "E10": 1,
         "SP95": 1
       },
-      "part": 3.7
+      "part": 4.4
     },
     "72": {
       "nom": "Sarthe",
@@ -1004,15 +1004,15 @@
     "95": {
       "nom": "Val-d'Oise",
       "stations": 102,
-      "enRupture": 14,
-      "recentes": 11,
+      "enRupture": 15,
+      "recentes": 12,
       "parCarburant": {
+        "Gazole": 4,
         "E10": 9,
-        "SP98": 10,
-        "Gazole": 3,
+        "SP98": 12,
         "SP95": 1
       },
-      "part": 13.7
+      "part": 14.7
     },
     "01": {
       "nom": "Ain",
