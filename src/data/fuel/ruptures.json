@@ -1,5 +1,5 @@
 {
-  "releveLe": "2026-12-23T20:42:35.181Z",
+  "releveLe": "2026-12-23T22:42:29.064Z",
   "source": "data.economie.gouv.fr, prix-des-carburants-en-france-flux-instantane-v2",
   "criteres": {
     "carburants": [
@@ -14,12 +14,12 @@
     "stationActiveJours": 10
   },
   "national": {
-    "stations": 9224,
-    "enRupture": 429,
-    "recentes": 346,
+    "stations": 9225,
+    "enRupture": 432,
+    "recentes": 349,
     "parCarburant": {
-      "Gazole": 97,
-      "E10": 199,
+      "Gazole": 101,
+      "E10": 201,
       "SP95": 73,
       "SP98": 253
     },
@@ -156,15 +156,15 @@
     "22": {
       "nom": "Côtes-d'Armor",
       "stations": 108,
-      "enRupture": 5,
-      "recentes": 5,
+      "enRupture": 6,
+      "recentes": 6,
       "parCarburant": {
-        "Gazole": 4,
+        "Gazole": 5,
         "E10": 3,
         "SP98": 2,
         "SP95": 1
       },
-      "part": 4.6
+      "part": 5.6
     },
     "23": {
       "nom": "Creuse",
@@ -269,7 +269,7 @@
       "parCarburant": {
         "E10": 10,
         "SP98": 7,
-        "Gazole": 1
+        "Gazole": 2
       },
       "part": 6.3
     },
@@ -287,14 +287,14 @@
     "33": {
       "nom": "Gironde",
       "stations": 208,
-      "enRupture": 8,
-      "recentes": 8,
+      "enRupture": 9,
+      "recentes": 9,
       "parCarburant": {
-        "E10": 5,
+        "E10": 6,
         "Gazole": 1,
         "SP98": 3
       },
-      "part": 3.8
+      "part": 4.3
     },
     "34": {
       "nom": "Hérault",
@@ -758,7 +758,7 @@
     },
     "74": {
       "nom": "Haute-Savoie",
-      "stations": 113,
+      "stations": 114,
       "enRupture": 5,
       "recentes": 5,
       "parCarburant": {
@@ -820,14 +820,15 @@
     "79": {
       "nom": "Deux-Sèvres",
       "stations": 62,
-      "enRupture": 3,
-      "recentes": 1,
+      "enRupture": 4,
+      "recentes": 2,
       "parCarburant": {
         "SP98": 2,
         "E10": 1,
-        "SP95": 1
+        "SP95": 1,
+        "Gazole": 1
       },
-      "part": 4.8
+      "part": 6.5
     },
     "80": {
       "nom": "Somme",
@@ -865,7 +866,7 @@
     },
     "83": {
       "nom": "Var",
-      "stations": 162,
+      "stations": 163,
       "enRupture": 3,
       "recentes": 1,
       "parCarburant": {
@@ -873,7 +874,7 @@
         "E10": 2,
         "SP98": 1
       },
-      "part": 1.9
+      "part": 1.8
     },
     "84": {
       "nom": "Vaucluse",
@@ -930,14 +931,14 @@
     },
     "89": {
       "nom": "Yonne",
-      "stations": 83,
+      "stations": 82,
       "enRupture": 4,
       "recentes": 3,
       "parCarburant": {
         "SP98": 3,
         "SP95": 1
       },
-      "part": 4.8
+      "part": 4.9
     },
     "90": {
       "nom": "Territoire de Belfort",
@@ -958,8 +959,8 @@
       "recentes": 15,
       "parCarburant": {
         "SP98": 12,
-        "Gazole": 2,
-        "E10": 6,
+        "Gazole": 3,
+        "E10": 7,
         "SP95": 1
       },
       "part": 13.4
