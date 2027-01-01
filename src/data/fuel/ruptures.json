@@ -1,5 +1,5 @@
 {
-  "releveLe": "2027-01-01T19:42:29.977Z",
+  "releveLe": "2027-01-01T20:42:25.730Z",
   "source": "data.economie.gouv.fr, prix-des-carburants-en-france-flux-instantane-v2",
   "criteres": {
     "carburants": [
@@ -14,14 +14,14 @@
     "stationActiveJours": 10
   },
   "national": {
-    "stations": 8419,
-    "enRupture": 521,
-    "recentes": 411,
+    "stations": 8422,
+    "enRupture": 523,
+    "recentes": 414,
     "parCarburant": {
-      "Gazole": 113,
-      "E10": 274,
+      "Gazole": 114,
+      "E10": 276,
       "SP95": 80,
-      "SP98": 347
+      "SP98": 350
     },
     "part": 6.2,
     "partRecentes": 4.9
@@ -289,7 +289,7 @@
     },
     "33": {
       "nom": "Gironde",
-      "stations": 197,
+      "stations": 198,
       "enRupture": 14,
       "recentes": 12,
       "parCarburant": {
@@ -364,8 +364,8 @@
       "enRupture": 4,
       "recentes": 2,
       "parCarburant": {
-        "Gazole": 4,
-        "E10": 2,
+        "Gazole": 3,
+        "E10": 1,
         "SP98": 2,
         "SP95": 1
       },
@@ -590,8 +590,8 @@
       "recentes": 29,
       "parCarburant": {
         "E10": 28,
-        "SP98": 21,
-        "Gazole": 10,
+        "SP98": 22,
+        "Gazole": 11,
         "SP95": 3
       },
       "part": 13.1
@@ -634,13 +634,14 @@
     },
     "63": {
       "nom": "Puy-de-Dôme",
-      "stations": 106,
-      "enRupture": 3,
-      "recentes": 3,
+      "stations": 107,
+      "enRupture": 4,
+      "recentes": 4,
       "parCarburant": {
-        "SP98": 3
+        "SP98": 3,
+        "E10": 1
       },
-      "part": 2.8
+      "part": 3.7
     },
     "64": {
       "nom": "Pyrénées-Atlantiques",
@@ -679,11 +680,11 @@
       "nom": "Bas-Rhin",
       "stations": 134,
       "enRupture": 16,
-      "recentes": 9,
+      "recentes": 10,
       "parCarburant": {
-        "Gazole": 5,
-        "E10": 4,
-        "SP98": 11,
+        "Gazole": 6,
+        "E10": 5,
+        "SP98": 12,
         "SP95": 5
       },
       "part": 11.9
@@ -703,7 +704,7 @@
     },
     "69": {
       "nom": "Rhône",
-      "stations": 179,
+      "stations": 180,
       "enRupture": 13,
       "recentes": 10,
       "parCarburant": {
@@ -712,7 +713,7 @@
         "Gazole": 3,
         "SP95": 4
       },
-      "part": 7.3
+      "part": 7.2
     },
     "70": {
       "nom": "Haute-Saône",
@@ -975,7 +976,7 @@
       "enRupture": 11,
       "recentes": 10,
       "parCarburant": {
-        "E10": 5,
+        "E10": 6,
         "SP98": 8
       },
       "part": 17.2
@@ -1057,12 +1058,13 @@
     "04": {
       "nom": "Alpes-de-Haute-Provence",
       "stations": 42,
-      "enRupture": 1,
-      "recentes": 1,
+      "enRupture": 2,
+      "recentes": 2,
       "parCarburant": {
+        "SP98": 1,
         "E10": 1
       },
-      "part": 2.4
+      "part": 4.8
     },
     "05": {
       "nom": "Hautes-Alpes",
